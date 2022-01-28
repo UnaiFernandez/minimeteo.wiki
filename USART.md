@@ -29,9 +29,9 @@ This function transmits a character to the receiver.
 
 #### Example
 
-´´´c
+```c
 USART_tx('u'); // Send 'u' character
-´´´
+```
 
 ### USART_rx()
 
